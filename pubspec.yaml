@@ -1,14 +1,14 @@
 name: bmsc
 description: A new Flutter project.
 
-publish_to: 'none'
+publish_to: "none"
 
 # this is a placeholder version, it will be replaced by the tag version in the github action
 version: 99.99.99
 compileSdkVersion: 34
 
 environment:
-  sdk: '>=3.5.0 <4.0.0'
+  sdk: ">=3.5.0 <4.0.0"
 
 dependencies:
   flutter:
@@ -52,18 +52,16 @@ dependencies:
   qr_flutter: ^4.1.0
   just_audio_platform_interface: ^4.5.0
   synchronized: ^3.3.0+3
-  
+
 flutter_launcher_icons:
   android: "launcher_icon"
   image_path: "assets/icon.png"
   adaptive_icon_background: "#ffffff"
   adaptive_icon_foreground: "assets/icon.png"
 
-
 dev_dependencies:
-  # flutter_test:
-  #   sdk: flutter
-
+  flutter_test:
+    sdk: flutter
   flutter_lints: ^5.0.0
 
 flutter:
