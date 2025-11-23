@@ -83,8 +83,8 @@ class MyApp extends StatelessWidget {
 
         return MaterialApp(
           navigatorKey: ErrorHandler.navigatorKey,
-          theme: ThemeProvider.lightTheme,  
-          darkTheme: ThemeProvider.darkTheme, 
+          theme: ThemeProvider.lightTheme,
+          darkTheme: ThemeProvider.darkTheme,
           themeMode: ThemeProvider.instance.themeMode,
           home: Builder(builder: (context) {
             return Scaffold(
@@ -134,11 +134,11 @@ class _MyHomePageState extends State<MyHomePage> with WidgetsBindingObserver {
   @override
   void didChangeAppLifecycleState(AppLifecycleState state) {
     if (state == AppLifecycleState.resumed) {
-      _checkClipboard();//回到前台
+      _checkClipboard();
     }
   }
 
-  Future<void> _checkClipboard() async {//检查粘贴板
+  Future<void> _checkClipboard() async {
     if (!(await SharedPreferencesService.getReadFromClipboard())) return;
     final clipboardData = await Clipboard.getData(Clipboard.kTextPlain);
     if (clipboardData?.text == null) return;
@@ -196,7 +196,7 @@ class _MyHomePageState extends State<MyHomePage> with WidgetsBindingObserver {
           onTap: () => Navigator.push(
             context,
             MaterialPageRoute<Widget>(builder: (_) => const AboutScreen()),
-          ),//定义按下触发界面
+          ), //定义按下触发界面
           child: Row(
             children: [
               const Text("BiliMusic"),
